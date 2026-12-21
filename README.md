@@ -26,6 +26,12 @@ The coding artifacts contain completed activities involving buffer overflows, ex
 - [Module Five Encryption Activity](Coding-Artifacts/5-2%20Assignment%20CS405.zip)
 - [Module Five Static Code Analysis Activity](Coding-Artifacts/5-3%20Assignment%20CS405.zip)
 
+## Portfolio Reflection
+
+The final reflection discusses the importance of adopting secure coding standards, addressing security throughout development, evaluating risk and mitigation costs, applying zero trust, and maintaining effective security policies.
+
+- [Portfolio Reflection](Reflection/8-2%20Reflection%20CS405.docx)
+
 ## Skills Demonstrated
 
 - Applying secure coding standards throughout the development life cycle
